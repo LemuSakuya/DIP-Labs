@@ -2,3 +2,6 @@
 !*/
 !*.py
 !/.gitignore
+.claude/
+.vscode/
+generate_report.py
